@@ -47,19 +47,19 @@
 		"node": ">=24.0.0"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.2.7",
-		"@commitlint/cli": "^20.1.0",
-		"@commitlint/config-conventional": "^20.0.0",
-		"@types/node": "^24.9.1",
-		"@vitest/coverage-v8": "^4.0.3",
-		"ajv": "^8.17.1",
+		"@biomejs/biome": "^2.6.10",
+		"@commitlint/cli": "^20.5.3",
+		"@commitlint/config-conventional": "^20.5.3",
+		"@types/node": "^24.19.5",
+		"@vitest/coverage-v8": "^4.1.12",
+		"ajv": "^8.20.0",
 		"ajv-formats": "^3.0.1",
 		"husky": "^9.1.7",
 		"typescript": "^5.9.3",
-		"vitest": "^4.0.2"
+		"vitest": "^4.1.12"
 	},
 	"dependencies": {
-		"@modelcontextprotocol/sdk": "^1.20.2",
-		"zod": "^4.0.0"
+		"@modelcontextprotocol/sdk": "^1.32.2",
+		"zod": "^4.6.7"
 	}
 }
